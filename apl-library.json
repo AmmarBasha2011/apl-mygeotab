@@ -1,0 +1,20 @@
+{
+  "name": "mygeotab",
+  "package": "mygeotab",
+  "version": "1.0.0",
+  "title": "مكتبة mygeotab — مكتبة mygeotab للغة APL للغة APL",
+  "description": "مكتبة mygeotab للغة APL. كلمات عربية للغة APL تلف حزمة mygeotab.",
+  "entry": "mygeotab_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mygeotab"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mygeotab"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mygeotab"
+}
